@@ -14,5 +14,5 @@ estudantes = db["estudantes"]
 estudantes.insert_one({"nome": "João", "idade": 20})
 
 # imprimindo o banco de dados
-for estudante in estudantes:
+for estudante in estudantes.find():
     print(estudante)
